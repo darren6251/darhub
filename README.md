@@ -2,8 +2,19 @@
 
 A fast, local-first study notebook for macOS. Everything lives on your Mac as plain Markdown files.
 
-> **Latest version:** v2.6.2 · **Platform:** macOS (Apple Silicon / Universal)  
+> **Latest version:** v2.7 · **Platform:** macOS (Apple Silicon / Universal)  
 > **[Download the latest release](../../releases/latest)**
+
+**Light on your Mac:** low CPU and memory use, built with Apple's own frameworks, and fully usable offline. The internet is only needed for optional extras: cloud AI and update checks.
+
+---
+
+## What's new in v2.7
+- **Tabs for open notes:** switch between notes like browser tabs, with Chrome-style shortcuts (⌘T, ⌘W, ⌥⌘→ / ⌥⌘←).
+- **More room to write:** the sidebar starts hidden; show it any time with ⌃⌘S.
+- **Faster mode switching:** Edit / Split / Preview now switch instantly, even on long notes.
+
+[Full release notes →](../../releases/latest)
 
 ---
 
@@ -11,6 +22,7 @@ A fast, local-first study notebook for macOS. Everything lives on your Mac as pl
 
 ### Organized for Studying
 - **Subject Library:** Group notes by course/subject, automatically structured into **Lectures**, **Tutorials**, **Practice**, and **Other**, plus custom subfolders.
+- **Note Tabs:** Every note you open gets a tab at the top of the window. Drag to reorder, drop a note from the Library to open it in a tab, and pick up where you left off after a restart.
 <img width="350" alt="First screenshot" src="https://github.com/user-attachments/assets/46ae2733-ab3c-4363-8488-2b85d5a0edf8" />
 <img width="350" alt="Second screenshot" src="https://github.com/user-attachments/assets/0995ed69-583e-42bf-bdaf-3d2c5ab2715f" />
 
@@ -26,17 +38,17 @@ A fast, local-first study notebook for macOS. Everything lives on your Mac as pl
 
 - **Rich Syntax:** LaTeX math (`$...$` and `$$...$$`), code blocks, callouts (`> [!formula]`, `> [!exam]`, collapsible toggles), resizable tables, images, and 5 highlight colors.
 - **Safety & History:** Automatic daily backups, earlier version snapshots (`↩ Back`), and two-way sync with any local or cloud-synced folder (iCloud Drive, Google Drive, Dropbox) in clean `.md` format.
-  <img width="575" height="216" alt="Screenshot 2026-12-01 at 6 23 43 PM" src="https://github.com/user-attachments/assets/0eacb58c-b334-4c6c-ab34-be9c7dde2591" />
+  <img width="575" height="216" alt="Screenshot 2026-12-01 at 6 23 43 PM" src="https://github.com/user-attachments/assets/0eacb58c-b334-4c6c-ab34-be9c7dde2591" />
 
 
 ### Built-in Study Tools
 - **Spaced-Repetition Flashcards:** Automatically generated from `Q:` / `A:` pairs and `{{cloze}}` blanks in your notes.
 - **Reading Practice Mode:** Side-by-side passage and questions layout with answer checking.
-<img width="400" alt="Screenshot 2026-12-01 at 6 24 46 PM" src="https://github.com/user-attachments/assets/2f3477af-1da0-4b53-a67b-2f1a486807a0" />
+<img width="400" alt="Screenshot 2026-12-01 at 6 24 46 PM" src="https://github.com/user-attachments/assets/2f3477af-1da0-4b53-a67b-2f1a486807a0" />
 - **Cheat Sheets:** Auto-collects formula/exam callouts and math blocks across a subject into one sheet.
 - **Tracker & Timer:** Built-in Pomodoro focus timer, study streak, exam countdowns, deadlines, and practice score tracking.
 
-<img width="400" alt="Screenshot 2026-12-01 at 6 24 01 PM" src="https://github.com/user-attachments/assets/f2e7fb7e-30f0-4774-b08a-ceb43addabfb" />
+<img width="400" alt="Screenshot 2026-12-01 at 6 24 01 PM" src="https://github.com/user-attachments/assets/f2e7fb7e-30f0-4774-b08a-ceb43addabfb" />
 
 ### Optional Local & Cloud AI
 - **AI Assistant:** Supports local models (`mlx_lm.server`), Groq, or copy-and-paste prompts for editing and studying.
@@ -47,13 +59,33 @@ A fast, local-first study notebook for macOS. Everything lives on your Mac as pl
 
 ---
 
+## Keyboard Shortcuts
+
+| Shortcut | Action |
+|---|---|
+| ⌘N / ⌘T | New note (⌘T opens it in a new tab) |
+| ⌘W | Close tab |
+| ⌥⇧⌘T | Reopen closed tab |
+| ⌥⌘→ / ⌥⌘← | Next / previous tab |
+| ⌥⌘1 … ⌥⌘9 | Go to tab 1–8 / last tab |
+| ⌘1 / ⌘2 / ⌘3 | Edit / Split / Preview |
+| ⌘O | Open a note by name |
+| ⌘K | Search notes |
+| ⌘P | Command palette |
+| ⌘0 | Library |
+| ⌃⌘S | Show / hide sidebar |
+
+---
+
 ## Installation
 
 1. Go to **[Releases](https://github.com/darren6251/darhub/releases/)** and download the latest `.zip` file.
 2. Unzip and drag **darNotes.app** into your **Applications** folder.
 3. On first launch, if macOS shows an unidentified developer warning, right-click **darNotes.app** → **Open** (or allow it in **System Settings → Privacy & Security**).
-  <img width="746" height="320" alt="Screenshot 2026-12-01 at 6 17 36 PM" src="https://github.com/user-attachments/assets/38df2f72-35b0-483a-a7ef-9613ba39a84a" />
+  <img width="746" height="320" alt="Screenshot 2026-12-01 at 6 17 36 PM" src="https://github.com/user-attachments/assets/38df2f72-35b0-483a-a7ef-9613ba39a84a" />
 4. Pick a folder to store your notebook, and you're ready to go.
+
+Already installed? Use **darNotes ▸ Check for Updates…** to update in place.
 
 ---
 
@@ -61,4 +93,4 @@ A fast, local-first study notebook for macOS. Everything lives on your Mac as pl
 
 All Rights Reserved. This repository distributes compiled releases only; the source code is closed source.
 
-Built by Darren Ng (yuma たなか). Email: darrenng@3-shot.com if any issues are found, any preferences would like add into the app.
+Built by Darren Ng (yuma たなか). Found a bug or have a feature you'd like added? Email **darrenng@3-shot.com**.
