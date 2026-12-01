@@ -42,7 +42,9 @@ A fast, local-first study notebook for macOS. Everything lives on your Mac as pl
 1. Go to **[Releases](https://github.com/darren6251/darhub/releases/)** and download the latest `.zip` file.
 2. Unzip and drag **darNotes.app** into your **Applications** folder.
 3. On first launch, if macOS shows an unidentified developer warning, right-click **darNotes.app** → **Open** (or allow it in **System Settings → Privacy & Security**).
-4. Pick a folder to store your notebook, and you're ready to go.
+  ![Uploading Screenshot 2026-12-01 at 6.16.36 PM.png…]()
+
+5. Pick a folder to store your notebook, and you're ready to go.
 
 ---
 
