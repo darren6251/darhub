@@ -10,9 +10,10 @@ A fast, local-first study notebook for macOS. Everything lives on your Mac as pl
 ---
 
 ## What's new in v2.7
-- **Tabs for open notes:** switch between notes like browser tabs, with Chrome-style shortcuts (⌘T, ⌘W, ⌥⌘→ / ⌥⌘←).
+- **Tabs for open notes:** switch between notes like browser tabs (⌘1–⌘9, ⌘T, ⌘W). Each tab keeps its own mode and place.
+- **Two tabs side by side:** read one note while you write another, on either side.
 - **More room to write:** the sidebar starts hidden; show it any time with ⌃⌘S.
-- **Faster mode switching:** Edit / Split / Preview now switch instantly, even on long notes.
+- **Faster mode switching:** Edit / Split / Preview now switch instantly, even on long notes. Their shortcuts moved to ⌥⌘1 / ⌥⌘2 / ⌥⌘3.
 
 [Full release notes →](../../releases/latest)
 
@@ -22,7 +23,8 @@ A fast, local-first study notebook for macOS. Everything lives on your Mac as pl
 
 ### Organized for Studying
 - **Subject Library:** Group notes by course/subject, automatically structured into **Lectures**, **Tutorials**, **Practice**, and **Other**, plus custom subfolders.
-- **Note Tabs:** Every note you open gets a tab at the top of the window. Drag to reorder, drop a note from the Library to open it in a tab, and pick up where you left off after a restart.
+- **Note Tabs:** Every note you open gets a tab at the top of the window, and each tab remembers its mode and where you were. Drag to reorder, drop a note from the Library to open it in a tab, and pick up where you left off after a restart.
+- **Side by Side:** Show a second tab next to the one you're editing (read-only), flip sides, or swap which one you edit.
 <img width="350" alt="First screenshot" src="https://github.com/user-attachments/assets/46ae2733-ab3c-4363-8488-2b85d5a0edf8" />
 <img width="350" alt="Second screenshot" src="https://github.com/user-attachments/assets/0995ed69-583e-42bf-bdaf-3d2c5ab2715f" />
 
@@ -64,11 +66,13 @@ A fast, local-first study notebook for macOS. Everything lives on your Mac as pl
 | Shortcut | Action |
 |---|---|
 | ⌘N / ⌘T | New note (⌘T opens it in a new tab) |
+| ⌘1 … ⌘9 | Go to tab 1–8 / last tab |
+| ⌥⌘→ / ⌥⌘← | Next / previous tab |
+| ⇧⌥⌘← / ⇧⌥⌘→ | Move tab left / right |
 | ⌘W | Close tab |
 | ⌥⇧⌘T | Reopen closed tab |
-| ⌥⌘→ / ⌥⌘← | Next / previous tab |
-| ⌥⌘1 … ⌥⌘9 | Go to tab 1–8 / last tab |
-| ⌘1 / ⌘2 / ⌘3 | Edit / Split / Preview |
+| `⌘\` / `⇧⌘\` | Show a tab beside / flip sides |
+| ⌥⌘1 / ⌥⌘2 / ⌥⌘3 | Edit / Split / Preview |
 | ⌘O | Open a note by name |
 | ⌘K | Search notes |
 | ⌘P | Command palette |
@@ -94,5 +98,3 @@ Already installed? Use **darNotes ▸ Check for Updates…** to update in place.
 All Rights Reserved. This repository distributes compiled releases only; the source code is closed source.
 
 Built by Darren Ng (yuma たなか). Found a bug or have a feature you'd like added? Email **darrenng@3-shot.com**.
-LinkedIn: https://www.linkedin.com/in/darren6251/
-
